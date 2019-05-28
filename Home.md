@@ -88,10 +88,6 @@ npm uninstall -g jquery // グローバル
 npm uninstall --save jquery // package.jsonのdependenciesから依存関係を削除する
 npm uninstall --save-dev jquery // package.jsonのdevDependenciesから依存関係を削除する
 ```
-
-
-
-
 ## ローカルインストールとグローバルインストール
 
 ### ローカルインストール
@@ -110,6 +106,14 @@ grunt のような、マシン全体で共有できるツールやライブラ�
 http://unageanu.hatenablog.com/entry/20150308/1425779692
 
 
+### まとめ
+-g でのインストールは全部共通。そうで無い場合は、カレントディレクトリ内のみ。
+
+
+## yarnの導入のしかた
+```
+npm install -g yarn
+```
 
 
 ## そのほか読んどくべき
