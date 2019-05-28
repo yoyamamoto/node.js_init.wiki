@@ -108,3 +108,9 @@ grunt のような、マシン全体で共有できるツールやライブラ�
 
 ### 引用元
 http://unageanu.hatenablog.com/entry/20150308/1425779692
+
+
+
+
+## そのほか読んどくべき
+https://qiita.com/hashrock/items/15f4a4961183cfbb2658
